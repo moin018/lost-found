@@ -1,0 +1,23 @@
+name: lost_and_found
+description: Lost and Found Community app (Epics 1-4), works on web, Android and iOS.
+publish_to: 'none'
+version: 1.1.0+2
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.2.2   # free local storage (localStorage on web)
+  image_picker: ^1.0.7         # photo selection (gallery/camera, works on web)
+  crypto: ^3.0.3               # password hashing
+  url_launcher: ^6.2.5         # free: opens email / phone apps for contact
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
